@@ -1,0 +1,8 @@
+[
+  {
+    "nome": "Meu Primeiro Jogo",
+    "descricao": "Descrição curta do jogo.",
+    "versao": "1.0",
+    "apk": "https://github.com/Mizael-sousa/loja-godot/releases/download/v1/meujogo.apk"
+  }
+]
